@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# data products (keep directory structure with .gitkeep)
+data/raw/*.csv
+data/processed/*.csv
+data/exports/*.xyz
+data/exports/*.png
+data/exports/*.jpg
+data/exports/*.jpeg

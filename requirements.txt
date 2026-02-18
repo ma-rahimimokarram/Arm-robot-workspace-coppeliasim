@@ -1,0 +1,5 @@
+numpy>=1.23
+matplotlib>=3.7
+
+# For sampling from CoppeliaSim:
+# pyrep (requires CoppeliaSim and compatible PyRep build)
